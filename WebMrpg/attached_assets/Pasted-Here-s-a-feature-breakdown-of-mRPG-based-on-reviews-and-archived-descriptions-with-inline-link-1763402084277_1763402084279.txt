@@ -1,0 +1,73 @@
+Here’s a **feature breakdown of mRPG**, based on reviews and archived descriptions, with inline links for reference:
+
+***
+
+### ✅ **Core Concept**
+
+mRPG was a **mobile-first play-by-post TTRPG platform** designed for asynchronous roleplay. Players and GMs could run campaigns without scheduling real-time sessions, making it ideal for busy or remote groups. [\[appshunter.io\]](https://appshunter.io/ios/app/1330423639)
+
+***
+
+### **Key Features**
+
+#### **1. Campaign Management**
+
+*   **Create and host campaigns**: GMs could set up multiple campaigns and invite players.
+*   **Looking for Players system**: Campaigns could be marked as “open,” allowing others to request to join.  
+    [Source](https://dev.mrpg.adrianocola.com/)
+
+#### **2. Character Sheets**
+
+*   **Custom templates**: GMs defined sheet templates for the system being played (e.g., D\&D, Pathfinder).
+*   **Player-controlled sheets**: Each player managed their own stats and attributes.  
+    [Source](https://appshunter.io/ios/app/1330423639)
+
+#### **3. Roleplay Interface**
+
+*   **Chat-based play**: Players could post as themselves or as their character; GMs could narrate or speak as NPCs.
+*   **Threaded posts**: Conversations and actions were organized in a chat-style format for easy reading.  
+    [Source](https://viewcast.com/app/mrpg-chat-with-dice-rolling/)
+
+#### **4. Dice Rolling**
+
+*   **Integrated dice roller**: Supported standard RPG notation (e.g., `1d20`, `3d6+2`).
+*   **Visible results**: Rolls appeared in the chat for transparency.  
+    [Source](https://appshunter.io/ios/app/1330423639)
+
+#### **5. Player Discovery**
+
+*   **Campaign search filters**: Players could find games by language, time zone, and tags.
+*   **Join requests**: Simple system for requesting entry into campaigns.  
+    [Source](https://mrpg.en.uptodown.com/android)
+
+#### **6. Multi-Campaign Support**
+
+*   Users could participate in **multiple campaigns simultaneously**, switching between them easily.  
+    [Source](https://appshunter.io/ios/app/1330423639)
+
+#### **7. GM Tools**
+
+*   **Macros for rolls**: Streamlined repetitive dice operations.
+*   **NPC interaction**: GMs could post as NPCs for immersive storytelling.  
+    [Source](https://viewcast.com/app/mrpg-chat-with-dice-rolling/)
+
+***
+
+### **Limitations & Issues**
+
+*   **Combat-heavy games were slow**: PbP format made tactical combat cumbersome.
+*   **No export feature**: Campaign logs were hard to review or archive.
+*   **Interface learning curve**: Some users found it tricky at first.  
+    [Source](https://www.reddit.com/r/rpg/comments/clyodb/does_anyone_use_the_mrpg_app/)
+
+***
+
+### **Platform & Tech**
+
+*   **Mobile-first**: Available on Android and iOS ([Android APK](https://mrpg.en.uptodown.com/android), [iOS](https://mrpg-chat-app-to-play-rpgs.en.softonic.com/iphone)).
+*   **No official web version** (users requested this feature).  
+    [Source](https://viewcast.com/app/mrpg-chat-with-dice-rolling/)
+
+***
+
+Do you want me to **turn this into a structured feature spec for a web app** (with suggested tech stack and database schema), or **map out the MVP feature set for your Replit project**?
